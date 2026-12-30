@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Best visit the new Arpanet version at https://github.com/aap/arpanet-zoo/. This repo is the initial 2025 version.
+
 # arpanet
 
 WORK IN PROGRESS - Probably too early unless you are involved.
